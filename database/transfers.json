@@ -1,0 +1,16 @@
+[
+    {
+        "plot_id": "PLT0001",
+        "from_owner": "002",
+        "to_owner": "003",
+        "reason": "Sale",
+        "transferred_at": "2026-05-25 22:08:00"
+    },
+    {
+        "plot_id": "PLT0002",
+        "from_owner": "001",
+        "to_owner": "003",
+        "reason": "PLT0002",
+        "transferred_at": "2026-05-25 22:40:04"
+    }
+]

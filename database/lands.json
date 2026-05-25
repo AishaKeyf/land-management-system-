@@ -1,0 +1,26 @@
+[
+    {
+        "plot_id": "PLT0001",
+        "location": "Garoowe-Waaberi",
+        "size": "1000m",
+        "owner_id": "003",
+        "status": "Owned",
+        "updated_at": "2026-05-25 21:30:45"
+    },
+    {
+        "plot_id": "PLT0002",
+        "location": "Garoowe-Hodan",
+        "size": "200smq",
+        "owner_id": "003",
+        "status": "Transferred",
+        "updated_at": "2026-05-25 22:40:04"
+    },
+    {
+        "plot_id": " PLT0003",
+        "location": "Garoowe-Israac",
+        "size": "500smq",
+        "owner_id": "001",
+        "status": "Owned",
+        "created_at": "2026-05-25 21:57:42"
+    }
+]
